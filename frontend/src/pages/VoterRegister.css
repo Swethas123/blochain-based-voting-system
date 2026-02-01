@@ -1,0 +1,2 @@
+.voter-register .help { font-size: 0.85rem; color: var(--text-muted); }
+.face-preview { max-width: 200px; max-height: 200px; border-radius: 8px; margin-top: 0.5rem; border: 1px solid var(--border); }

@@ -1,0 +1,28 @@
+.public-page h1 { margin-top: 0; }
+.public-desc { color: var(--text-muted); margin-bottom: 1.5rem; }
+.backend-error-banner {
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid var(--danger);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  color: var(--text);
+}
+.backend-error-banner strong { display: block; margin-bottom: 0.25rem; }
+.backend-error-banner p { margin: 0.25rem 0; }
+.backend-hint { font-size: 0.85rem; margin-top: 0.5rem; }
+.backend-hint code { background: var(--surface); padding: 0.2rem 0.4rem; border-radius: 4px; }
+.public-page .election-select { margin-bottom: 1.5rem; }
+.public-page .election-select select { padding: 0.5rem 1rem; font-size: 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; color: var(--text); min-width: 220px; }
+.results-section, .chain-section { margin-top: 1.5rem; }
+.results-box, .chain-box { background: var(--surface); padding: 1rem; border-radius: 8px; border: 1px solid var(--border); }
+.results-list { list-style: none; padding: 0; }
+.results-list li { padding: 0.35rem 0; }
+.results-list .symbol { color: var(--text-muted); }
+.chain-status.valid { color: var(--success); }
+.chain-status.compromised { color: var(--danger); }
+.chain-list { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.75rem; }
+.chain-block { padding: 0.5rem; background: var(--bg); border-radius: 6px; font-size: 0.8rem; word-break: break-all; }
+.chain-block code { display: block; margin: 0.25rem 0; }
+.chain-block .time { color: var(--text-muted); font-size: 0.75rem; }
+.muted { color: var(--text-muted); }
